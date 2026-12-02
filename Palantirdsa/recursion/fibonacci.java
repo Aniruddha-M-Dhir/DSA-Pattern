@@ -1,4 +1,4 @@
-package Palantirdsa;
+package Palantirdsa.recursion;
 
 import java.util.*;
 
