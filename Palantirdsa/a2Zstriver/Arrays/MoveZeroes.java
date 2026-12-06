@@ -29,6 +29,28 @@ public class MoveZeroes {
 
     static void moveZeroes(int[] nums) {
 
+        /*
+         * int j = -1;
+         * for (int i = 0; i < nums.length; i++) {
+         * if (nums[i] == 0) {
+         * j = i;
+         * break;
+         * }
+         * }
+         * for (int i = j + 1; i < nums.length; i++) {
+         * if (nums[j] == 0 && nums[i] != 0) {
+         * int temp = nums[j];
+         * nums[j] = nums[i];
+         * nums[i] = temp;
+         * i++;
+         * j++;
+         * } else {
+         * i++;
+         * }
+         * 
+         * }
+         */
+
         int j = -1;
         for (int i = 0; i < nums.length; i++) {
             if (nums[i] == 0) {
@@ -37,14 +59,11 @@ public class MoveZeroes {
             }
         }
         for (int i = j + 1; i < nums.length; i++) {
-            if (nums[j] == 0 && nums[i] != 0) {
+            if (nums[i] != 0) {
                 int temp = nums[j];
                 nums[j] = nums[i];
                 nums[i] = temp;
-                i++;
                 j++;
-            } else {
-                i++;
             }
 
         }

@@ -4,21 +4,39 @@ import java.util.*;
 
 public class MaxOnes {
     static int findMaxConsecutiveOnes(int[] nums) {
+        /*
+         * int counter = 0;
+         * int largestCounter = 0;
+         * for (int i = 0; i < nums.length; i++) {
+         * if (nums[i] == 1) {
+         * counter++;
+         * if (counter > largestCounter) {
+         * largestCounter = counter;
+         * 
+         * }
+         * 
+         * } else if (nums[i] != 1) {
+         * counter = 0;
+         * }
+         * }
+         * return largestCounter;
+         */
+
         int counter = 0;
-        int largestCounter = 0;
+        int maxCount = 0;
         for (int i = 0; i < nums.length; i++) {
             if (nums[i] == 1) {
                 counter++;
-                if (counter > largestCounter) {
-                    largestCounter = counter;
-
+                if (counter > maxCount) {
+                    maxCount = counter;
                 }
 
-            } else if (nums[i] != 1) {
+            } else if (nums[i] == 0) {
                 counter = 0;
             }
+
         }
-        return largestCounter;
+        return maxCount;
 
     }
 

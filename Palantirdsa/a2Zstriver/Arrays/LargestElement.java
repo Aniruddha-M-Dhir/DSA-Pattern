@@ -3,14 +3,26 @@ package Palantirdsa.a2Zstriver.Arrays;
 import java.util.*;
 
 public class LargestElement {
-    static int largestElement(int[] nums) {
-        int largest = nums[0];
-        for (int i = 0; i < nums.length; i++) {
-            if (nums[i] > largest) {
-                largest = nums[i];
+    /*
+     * static int largestElement(int[] nums) {
+     * int largest = nums[0];
+     * for (int i = 0; i < nums.length; i++) {
+     * if (nums[i] > largest) {
+     * largest = nums[i];
+     * }
+     * }
+     * return largest;
+     */
+
+    static int largestElement(int[] arr) {
+        int largest = arr[0];
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] > largest) {
+                largest = arr[i];
             }
         }
         return largest;
+    }
 
     }
 

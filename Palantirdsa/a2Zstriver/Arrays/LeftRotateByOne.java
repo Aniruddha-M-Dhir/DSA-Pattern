@@ -4,9 +4,18 @@ import java.util.Scanner;
 
 public class LeftRotateByOne {
     static void rotateArrayByOne(int[] nums) {
+        /*
+         * int temp = nums[0];
+         * for (int i = 0; i < nums.length - 1; i++) {
+         * nums[i] = nums[i + 1];
+         * }
+         * nums[nums.length - 1] = temp;
+         */
+
         int temp = nums[0];
         for (int i = 0; i < nums.length - 1; i++) {
             nums[i] = nums[i + 1];
+
         }
         nums[nums.length - 1] = temp;
 
