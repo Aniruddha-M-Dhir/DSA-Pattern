@@ -22,17 +22,34 @@ public class MaxOnes {
          * return largestCounter;
          */
 
-        int counter = 0;
+        /*
+         * int counter = 0;
+         * int maxCount = 0;
+         * for (int i = 0; i < nums.length; i++) {
+         * if (nums[i] == 1) {
+         * counter++;
+         * if (counter > maxCount) {
+         * maxCount = counter;
+         * }
+         * 
+         * } else if (nums[i] == 0) {
+         * counter = 0;
+         * }
+         * 
+         * }
+         * return maxCount;
+         */
+
+        int count = 0;
         int maxCount = 0;
         for (int i = 0; i < nums.length; i++) {
             if (nums[i] == 1) {
-                counter++;
-                if (counter > maxCount) {
-                    maxCount = counter;
+                count++;
+                if (count > maxCount) {
+                    maxCount = count;
                 }
-
-            } else if (nums[i] == 0) {
-                counter = 0;
+            } else {
+                count = 0;
             }
 
         }
